@@ -1,0 +1,12 @@
+{
+	"name": "ds_postgres",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_postgres_caresync",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "PostgreSqlV2Table",
+		"schema": []
+	}
+}
